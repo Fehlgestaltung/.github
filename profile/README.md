@@ -1,6 +1,6 @@
 # Fehlgestaltung
 
-Design-Duo aus Halle (Yannick & Nils) mit Schwerpunkt auf Multimedia-Design: Prototyping, Animation, Videoediting und interaktive Anwendungen.
+Design-Trio aus Halle (Yannick, Nils und Björn) mit Schwerpunkt auf Multimedia-Design: Prototyping, Animation, Videoediting und interaktive Anwendungen.
 
 In dieser Organisation veröffentlichen wir ausgewählte digitale Projekte, Code-Beispiele und Werkzeuge aus unserer Arbeit.
 
